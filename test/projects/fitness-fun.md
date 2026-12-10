@@ -62,7 +62,48 @@ By adding playful, unexpected events to otherwise repetitive fitness-machine exe
 
 ## Screenshots
 
-Screenshots of the Nature and Funfair themes will be added here.
+## Screenshots
+
+Click an image to open it at full size.
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;align-items:start;">
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/fitness-fun/menus.webp' | relative_url }}">
+      <img src="{{ '/assets/images/fitness-fun/menus.webp' | relative_url }}" alt="Fitness Fun menu for selecting themes and exercise machines" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Menus</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/fitness-fun/dolphin.webp' | relative_url }}">
+      <img src="{{ '/assets/images/fitness-fun/dolphin.webp' | relative_url }}" alt="Dolphin jumping out of the water near a sailing ship in the Nature theme" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Dolphin</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/fitness-fun/haunted-house.webp' | relative_url }}">
+      <img src="{{ '/assets/images/fitness-fun/haunted-house.webp' | relative_url }}" alt="Haunted House scene with a mummy and a pool table" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Haunted House</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/fitness-fun/rowing-machine.webp' | relative_url }}">
+      <img src="{{ '/assets/images/fitness-fun/rowing-machine.webp' | relative_url }}" alt="Rowing machine exercise with the current frequency displayed" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Rowing Machine</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/fitness-fun/ab-crunch-puncher.webp' | relative_url }}">
+      <img src="{{ '/assets/images/fitness-fun/ab-crunch-puncher.webp' | relative_url }}" alt="Punch machine attraction in the Funfair theme" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Puncher</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/fitness-fun/camel-race.webp' | relative_url }}">
+      <img src="{{ '/assets/images/fitness-fun/camel-race.webp' | relative_url }}" alt="Camel race arcade game in the Funfair theme" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Camel Race</figcaption>
+  </figure>
+</div>
 
 ## Project details
 
