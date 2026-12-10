@@ -46,13 +46,23 @@ The central idea behind Fitness Fun is simple: make the effort of exercising mor
 
 By adding playful, unexpected events to otherwise repetitive fitness-machine exercises, the application creates a more entertaining way to experience a workout.
 
-## Project media
+## Gameplay video
 
-Screenshots and gameplay footage will be added here to show the Nature and Funfair themes in action.
+<div class="video-embed">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/nKbMdkiAz_c"
+    title="Fitness Fun – Augmented Reality gameplay"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
 
-**Screenshots:** Add images to `assets/images/fitness-fun/`.
+<p><a href="https://youtu.be/nKbMdkiAz_c" target="_blank" rel="noopener">Watch the gameplay video on YouTube</a></p>
 
-**Gameplay video:** Add a public YouTube or Vimeo link when the video is ready.
+## Screenshots
+
+Screenshots of the Nature and Funfair themes will be added here.
 
 ## Project details
 
