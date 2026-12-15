@@ -52,7 +52,7 @@ The application was developed in cooperation with **Captain VR8 Life Coaching**,
 
 ## Screenshots
 
-Click an image to open it at full size.
+The screenshots below show three scenarios from the application. Click an image to open it at full size.
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;align-items:start;">
   <figure style="margin:0;">
