@@ -36,13 +36,25 @@ This scenario is intended to reinforce that reporting sextortion is an option an
 
 The application was developed in cooperation with **Captain VR8 Life Coaching**, combining immersive 360-degree storytelling with a life-coaching perspective.
 
-## Project media
+## Video
 
-Screenshots and 360-degree video excerpts will be added here to show the application and its scenarios. Any media selected for the public portfolio should be suitable for a public audience and should not expose personal or identifying details of participants.
+<div class="video-embed">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/w0etKFRB9sg"
+    title="Friend or Enemy – video"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<p><a href="https://www.youtube.com/watch?v=w0etKFRB9sg" target="_blank" rel="noopener">Watch the Friend or Enemy video on YouTube</a></p>
+
+## Screenshots
+
+Screenshots of the application and its 360-degree scenarios will be added here. Any media selected for the public portfolio should be suitable for a public audience and should not expose personal or identifying details of participants.
 
 **Screenshots:** Add approved images to `assets/images/friend-or-enemy/`.
-
-**Video:** Add an approved public video link when available.
 
 ## Project details
 
