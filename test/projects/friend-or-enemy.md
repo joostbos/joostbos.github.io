@@ -52,9 +52,28 @@ The application was developed in cooperation with **Captain VR8 Life Coaching**,
 
 ## Screenshots
 
-Screenshots of the application and its 360-degree scenarios will be added here. Any media selected for the public portfolio should be suitable for a public audience and should not expose personal or identifying details of participants.
+Click an image to open it at full size.
 
-**Screenshots:** Add approved images to `assets/images/friend-or-enemy/`.
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;align-items:start;">
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/friend-or-enemy/catcalling.webp' | relative_url }}">
+      <img src="{{ '/assets/images/friend-or-enemy/catcalling.webp' | relative_url }}" alt="Catcalling scenario from Friend or Enemy" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Catcalling</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/friend-or-enemy/netflix.webp' | relative_url }}">
+      <img src="{{ '/assets/images/friend-or-enemy/netflix.webp' | relative_url }}" alt="Netflix scenario from Friend or Enemy" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Netflix</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/friend-or-enemy/sextortion.webp' | relative_url }}">
+      <img src="{{ '/assets/images/friend-or-enemy/sextortion.webp' | relative_url }}" alt="Sextortion scenario from Friend or Enemy" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Sextortion</figcaption>
+  </figure>
+</div>
 
 ## Project details
 
