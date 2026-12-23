@@ -37,13 +37,62 @@ Playground was developed in collaboration with **MiTale**, a Finnish company, as
 
 The collaboration brought together expertise to explore how interactive technology can contribute to children's movement and physical education.
 
-## Project media
+## Gameplay video
 
-Screenshots and video will be added here to show the activities, the child-facing experience and how Playground can be used during PE classes.
+<div class="video-embed">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Jme2OkkgWs0"
+    title="Playground – gameplay"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
 
-**Screenshots:** Add images to `assets/images/playground/`.
+<p><a href="https://www.youtube.com/watch?v=Jme2OkkgWs0" target="_blank" rel="noopener">Watch the Playground gameplay video on YouTube</a></p>
 
-**Video:** Add a public YouTube or Vimeo link when the video is ready.
+## Screenshots
+
+Click an image to open it at full size.
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;align-items:start;">
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/playground/menu-selectie.webp' | relative_url }}">
+      <img src="{{ '/assets/images/playground/menu-selectie.webp' | relative_url }}" alt="Playground menu for selecting an activity" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Menu Selectie</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/playground/menu-wipeout.webp' | relative_url }}">
+      <img src="{{ '/assets/images/playground/menu-wipeout.webp' | relative_url }}" alt="Playground Wipeout activity menu" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Menu Wipeout</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/playground/menu-reaction.webp' | relative_url }}">
+      <img src="{{ '/assets/images/playground/menu-reaction.webp' | relative_url }}" alt="Playground Reaction activity menu" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Menu Reaction</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/playground/screenshot-wipeout.webp' | relative_url }}">
+      <img src="{{ '/assets/images/playground/screenshot-wipeout.webp' | relative_url }}" alt="Gameplay screenshot from Playground Wipeout" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Screenshot Wipeout</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/playground/screenshot-reaction.webp' | relative_url }}">
+      <img src="{{ '/assets/images/playground/screenshot-reaction.webp' | relative_url }}" alt="Gameplay screenshot from Playground Reaction" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Screenshot Reaction</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <a href="{{ '/assets/images/playground/ruimte.webp' | relative_url }}">
+      <img src="{{ '/assets/images/playground/ruimte.webp' | relative_url }}" alt="Overview of the colourful indoor Playground environment" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+    </a>
+    <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Ruimte</figcaption>
+  </figure>
+</div>
 
 ## Project details
 
