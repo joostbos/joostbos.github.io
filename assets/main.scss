@@ -82,12 +82,6 @@ h3 { font-size: 1.25rem; font-weight: 750; }
 }
 blockquote { border-left-color: var(--orange); }
 .site-footer { border-top: 1px solid #e9eaf2; }
-@media (max-width: 900px) {
-  .media-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 520px) {
-  .media-gallery { grid-template-columns: 1fr; }
-}
 @media (max-width: 600px) {
   .page-content { padding-top: 1.5rem; }
 }
@@ -237,4 +231,12 @@ blockquote { border-left-color: var(--orange); }
     margin: 1rem 0 1.5rem;
     border-radius: 12px;
   }
+}
+
+/* Keep screenshot thumbnails the same width on every project page. */
+@media (max-width: 900px) {
+  .media-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .media-gallery { grid-template-columns: 1fr; }
 }
