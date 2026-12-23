@@ -31,7 +31,7 @@ A selection of Virtual Reality and Augmented Reality experiences. Each project i
   </a>
 
   <a class="project-card" href="{{ '/test/projects/playground/' | relative_url }}">
-    <div class="project-art"><img src="{{ '/assets/images/playground/ruimte.webp' | relative_url }}" alt="Playground: colourful indoor obstacle course" loading="lazy" decoding="async"><span>04</span><strong>MOVE<br>TOGETHER</strong></div>
+    <div class="project-art"><img src="{{ '/assets/images/playground/screenshot-wipeout.webp' | relative_url }}" alt="Playground: Wipeout gameplay screenshot" loading="lazy" decoding="async"><span>04</span><strong>MOVE<br>TOGETHER</strong></div>
     <div class="project-card-body"><p class="project-type">CHILDREN · PHYSICAL EDUCATION</p><h3>Playground</h3><p>Motor skills through active play</p></div>
   </a>
 
