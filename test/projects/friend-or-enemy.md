@@ -290,22 +290,22 @@ The application was developed in cooperation with **Captain VR8 Life Coaching**,
 
 The screenshots below show three scenarios from the application. Click an image to open it at full size.
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;align-items:start;">
-  <figure style="margin:0;">
+<div class="media-gallery">
+  <figure>
     <a href="{{ '/assets/images/friend-or-enemy/catcalling.webp' | relative_url }}">
-      <img src="{{ '/assets/images/friend-or-enemy/catcalling.webp' | relative_url }}" alt="Catcalling scenario from Friend or Enemy" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+      <img src="{{ '/assets/images/friend-or-enemy/catcalling.webp' | relative_url }}" alt="Catcalling scenario from Friend or Enemy" loading="lazy" decoding="async">
     </a>
     <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Catcalling</figcaption>
   </figure>
-  <figure style="margin:0;">
+  <figure>
     <a href="{{ '/assets/images/friend-or-enemy/netflix.webp' | relative_url }}">
-      <img src="{{ '/assets/images/friend-or-enemy/netflix.webp' | relative_url }}" alt="Netflix scenario from Friend or Enemy" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+      <img src="{{ '/assets/images/friend-or-enemy/netflix.webp' | relative_url }}" alt="Netflix scenario from Friend or Enemy" loading="lazy" decoding="async">
     </a>
     <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Netflix</figcaption>
   </figure>
-  <figure style="margin:0;">
+  <figure>
     <a href="{{ '/assets/images/friend-or-enemy/sextortion.webp' | relative_url }}">
-      <img src="{{ '/assets/images/friend-or-enemy/sextortion.webp' | relative_url }}" alt="Sextortion scenario from Friend or Enemy" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+      <img src="{{ '/assets/images/friend-or-enemy/sextortion.webp' | relative_url }}" alt="Sextortion scenario from Friend or Enemy" loading="lazy" decoding="async">
     </a>
     <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Sextortion</figcaption>
   </figure>
