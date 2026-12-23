@@ -55,40 +55,40 @@ The collaboration brought together expertise to explore how interactive technolo
 
 Click an image to open it at full size.
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;align-items:start;">
-  <figure style="margin:0;">
+<div class="media-gallery">
+  <figure>
     <a href="{{ '/assets/images/playground/menu-selectie.webp' | relative_url }}">
-      <img src="{{ '/assets/images/playground/menu-selectie.webp' | relative_url }}" alt="Playground menu for selecting an activity" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+      <img src="{{ '/assets/images/playground/menu-selectie.webp' | relative_url }}" alt="Playground menu for selecting an activity" loading="lazy" decoding="async">
     </a>
     <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Menu Selectie</figcaption>
   </figure>
-  <figure style="margin:0;">
+  <figure>
     <a href="{{ '/assets/images/playground/menu-wipeout.webp' | relative_url }}">
-      <img src="{{ '/assets/images/playground/menu-wipeout.webp' | relative_url }}" alt="Playground Wipeout activity menu" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+      <img src="{{ '/assets/images/playground/menu-wipeout.webp' | relative_url }}" alt="Playground Wipeout activity menu" loading="lazy" decoding="async">
     </a>
     <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Menu Wipeout</figcaption>
   </figure>
-  <figure style="margin:0;">
+  <figure>
     <a href="{{ '/assets/images/playground/menu-reaction.webp' | relative_url }}">
-      <img src="{{ '/assets/images/playground/menu-reaction.webp' | relative_url }}" alt="Playground Reaction activity menu" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+      <img src="{{ '/assets/images/playground/menu-reaction.webp' | relative_url }}" alt="Playground Reaction activity menu" loading="lazy" decoding="async">
     </a>
     <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Menu Reaction</figcaption>
   </figure>
-  <figure style="margin:0;">
+  <figure>
     <a href="{{ '/assets/images/playground/screenshot-wipeout.webp' | relative_url }}">
-      <img src="{{ '/assets/images/playground/screenshot-wipeout.webp' | relative_url }}" alt="Gameplay screenshot from Playground Wipeout" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+      <img src="{{ '/assets/images/playground/screenshot-wipeout.webp' | relative_url }}" alt="Gameplay screenshot from Playground Wipeout" loading="lazy" decoding="async">
     </a>
     <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Screenshot Wipeout</figcaption>
   </figure>
-  <figure style="margin:0;">
+  <figure>
     <a href="{{ '/assets/images/playground/screenshot-reaction.webp' | relative_url }}">
-      <img src="{{ '/assets/images/playground/screenshot-reaction.webp' | relative_url }}" alt="Gameplay screenshot from Playground Reaction" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+      <img src="{{ '/assets/images/playground/screenshot-reaction.webp' | relative_url }}" alt="Gameplay screenshot from Playground Reaction" loading="lazy" decoding="async">
     </a>
     <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Screenshot Reaction</figcaption>
   </figure>
-  <figure style="margin:0;">
+  <figure>
     <a href="{{ '/assets/images/playground/ruimte.webp' | relative_url }}">
-      <img src="{{ '/assets/images/playground/ruimte.webp' | relative_url }}" alt="Overview of the colourful indoor Playground environment" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;">
+      <img src="{{ '/assets/images/playground/ruimte.webp' | relative_url }}" alt="Overview of the colourful indoor Playground environment" loading="lazy" decoding="async">
     </a>
     <figcaption style="margin-top:0.5rem;text-align:center;font-weight:600;">Ruimte</figcaption>
   </figure>
