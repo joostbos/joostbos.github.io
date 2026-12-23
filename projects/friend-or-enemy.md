@@ -1,16 +1,10 @@
 ---
 layout: page
 title: Friend or Enemy
-permalink: /test/projects/friend-or-enemy/
+permalink: /projects/friend-or-enemy/
 ---
 
-<div class="test-banner" role="status">
-  <span class="test-banner-icon">🧪</span>
-  <div>
-    <strong>TESTVERSIE · PORTFOLIO IN ONTWIKKELING</strong>
-    <p>This is a preview of the portfolio. Project information, images and videos are still being completed.</p>
-  </div>
-</div>
+
 
 # Friend or Enemy
 
@@ -321,4 +315,4 @@ The screenshots below show three scenarios from the application. Click an image 
 
 ---
 
-[← Back to all test projects]({{ '/test/projects/' | relative_url }})
+[← Back to all projects]({{ '/projects/' | relative_url }})

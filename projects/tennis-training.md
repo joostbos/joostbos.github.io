@@ -1,16 +1,10 @@
 ---
 layout: page
 title: Tennis Training
-permalink: /test/projects/tennis-training/
+permalink: /projects/tennis-training/
 ---
 
-<div class="test-banner" role="status">
-  <span class="test-banner-icon">🧪</span>
-  <div>
-    <strong>TESTVERSIE · PORTFOLIO IN ONTWIKKELING</strong>
-    <p>This is a preview of the portfolio. Project information, images and gameplay videos are still being completed.</p>
-  </div>
-</div>
+
 
 # Tennis Training
 
@@ -104,4 +98,4 @@ Click an image to open it at full size.
 
 ---
 
-[← Back to all test projects]({{ '/test/projects/' | relative_url }})
+[← Back to all projects]({{ '/projects/' | relative_url }})

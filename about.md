@@ -1,16 +1,10 @@
 ---
 layout: page
 title: About
-permalink: /test/about/
+permalink: /about/
 ---
 
-<div class="test-banner" role="status">
-  <span class="test-banner-icon">🧪</span>
-  <div>
-    <strong>TESTVERSIE · PORTFOLIO IN ONTWIKKELING</strong>
-    <p>This is a preview of the portfolio. Project information, images and gameplay videos are still being completed.</p>
-  </div>
-</div>
+
 
 # About Joost
 
@@ -32,5 +26,3 @@ I am interested in how immersive technologies can create new ways to experience 
 ### Technology
 
 **Unity** is the game engine used across the projects featured in this portfolio.
-
-This portfolio focuses on the experiences and results. Project-specific details, visuals and videos will be added as they are prepared for publication.
