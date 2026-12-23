@@ -56,18 +56,20 @@ h3 { font-size: 1.25rem; font-weight: 750; }
   box-shadow: 0 16px 34px rgba(30, 35, 70, .12); text-decoration: none;
 }
 .project-art {
-  min-height: 190px; padding: 1.25rem; display: flex; flex-direction: column;
-  justify-content: space-between; color: #fff; position: relative; overflow: hidden;
+  position: relative; display: flex; flex-direction: column; justify-content: space-between;
+  aspect-ratio: 16 / 9; min-height: 0; padding: 1.25rem;
+  color: #fff; overflow: hidden; isolation: isolate;
 }
-.project-art:after {
-  content: ""; width: 180px; height: 180px; border: 26px solid rgba(255,255,255,.19);
-  border-radius: 50%; position: absolute; right: -32px; bottom: -70px;
+.project-art::before {
+  content: ""; position: absolute; inset: 0; z-index: 0;
+  background: linear-gradient(180deg, rgba(10, 14, 28, .12), rgba(10, 14, 28, .64));
 }
-.project-art span { font-size: .85rem; font-weight: 800; opacity: .8; }
-.project-art strong { font-size: 2rem; line-height: 1; letter-spacing: -.05em; z-index: 1; }
-.art-baseball { background: linear-gradient(135deg, #293d75, #5779d8 55%, #8e73e7); }
-.art-tennis { background: linear-gradient(135deg, #087f78, #27b5a0 55%, #99d76d); }
-.art-fitness { background: linear-gradient(135deg, #ef784e, #eea348 55%, #e8c95c); }
+.project-art img {
+  position: absolute; inset: 0; z-index: -1;
+  display: block; width: 100%; height: 100%; object-fit: cover;
+}
+.project-art span { position: relative; z-index: 1; font-size: .85rem; font-weight: 800; opacity: .9; text-shadow: 0 1px 5px rgba(0,0,0,.45); }
+.project-art strong { position: relative; z-index: 1; font-size: 2rem; line-height: 1; letter-spacing: -.05em; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
 .project-card-body { padding: 1.1rem 1.2rem 1.25rem; }
 .project-card-body h3 { margin: .2rem 0; }
 .project-card-body p:last-child { margin-bottom: 0; color: var(--muted); }
@@ -80,8 +82,13 @@ h3 { font-size: 1.25rem; font-weight: 750; }
 }
 blockquote { border-left-color: var(--orange); }
 .site-footer { border-top: 1px solid #e9eaf2; }
+@media (max-width: 900px) {
+  .media-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .media-gallery { grid-template-columns: 1fr; }
+}
 @media (max-width: 600px) {
-  .project-art { min-height: 165px; }
   .page-content { padding-top: 1.5rem; }
 }
 
@@ -135,14 +142,12 @@ blockquote { border-left-color: var(--orange); }
 .test-banner strong { display: block; color: #4d3aa5; font-size: .88rem; letter-spacing: .06em; }
 .test-banner p { margin: .25rem 0 0; color: #49436b; font-size: .92rem; }
 
-.art-playground { background: linear-gradient(135deg, #315b9b, #3ba4ad 55%, #83c7b1); }
 
-.art-friend { background: linear-gradient(135deg, #563b86, #9a5c9a 55%, #e58a71); }
 
 /* Umpire Training project media */
 .media-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem;
   margin: 1.25rem 0 2rem;
 }
